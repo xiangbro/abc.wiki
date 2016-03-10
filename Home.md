@@ -16,7 +16,7 @@ Short description of the app
 
 Idea Proposal
 
-•	[abcd](www.qq.com)
+•	[abcd](http://www.qq.com)
 
 Product Backlog
 
